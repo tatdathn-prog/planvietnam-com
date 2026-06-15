@@ -1,0 +1,33 @@
+<svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap');
+      .brand { font-family: 'Playfair Display', 'Georgia', serif; font-weight: 400; font-size: 26px; fill: #0d6b4f; }
+      .dot-vn { font-family: 'Inter', 'Arial', sans-serif; font-weight: 400; font-size: 14px; font-style: italic; fill: #0d6b4f; }
+      .slogan { font-family: 'Inter', 'Arial', sans-serif; font-weight: 400; font-size: 9px; font-style: italic; fill: #8b9d8b; }
+    </style>
+  </defs>
+
+  <!-- Lotus icon (24x24 viewBox, scaled) -->
+  <g transform="translate(4, 6) scale(1)">
+    <!-- Center petal -->
+    <path d="M12 2C12 2 15.5 8 15.5 12C15.5 15 14 17.5 12 18.5C10 17.5 8.5 15 8.5 12C8.5 8 12 2 12 2Z"
+          fill="#d1fae5" stroke="#0d6b4f" stroke-width="0.8"/>
+    <!-- Left petal -->
+    <path d="M6.5 6C6.5 6 9 10.5 9 13C9 15.5 7.5 17 6 17C4.5 17 4 15.5 4 13C4 10.5 6.5 6 6.5 6Z"
+          fill="#ecfdf5" stroke="#0d6b4f" stroke-width="0.7"/>
+    <!-- Right petal -->
+    <path d="M17.5 6C17.5 6 20 10.5 20 13C20 15.5 19.5 17 18 17C16.5 17 15 15.5 15 13C15 10.5 17.5 6 17.5 6Z"
+          fill="#ecfdf5" stroke="#0d6b4f" stroke-width="0.7"/>
+    <!-- Outer left petal -->
+    <path d="M4 10.5C4 10.5 5.5 14 5.5 15.5C5.5 17 4.5 18 3.5 18C2.5 18 2 16.5 2 15C2 13 4 10.5 4 10.5Z"
+          fill="#d1fae5" stroke="#0d6b4f" stroke-width="0.5"/>
+    <!-- Outer right petal -->
+    <path d="M20 10.5C20 10.5 21.5 14 21.5 15.5C21.5 17 20.5 18 19.5 18C18.5 18 18 16.5 18 15C18 13 20 10.5 20 10.5Z"
+          fill="#d1fae5" stroke="#0d6b4f" stroke-width="0.5"/>
+  </g>
+
+  <!-- Text -->
+  <text x="48" y="24" class="brand">PlanVietnam<text class="dot-vn">.vn</text></text>
+  <text x="48" y="37" class="slogan">Plan your Vietnam trip in minutes</text>
+</svg>
