@@ -1,0 +1,143 @@
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { Sparkles, ArrowRight, Bot, Globe, MapPin, Star, Users, Shield } from "lucide-react";
+
+const SLIDES = [
+  { title: "Discover Vietnam", subtitle: "Natural Wonders", desc: "From Ha Long Bay's emerald waters to Sapa's misty peaks.", bg: "bg-gradient-to-br from-emerald-700 via-teal-600 to-cyan-500" },
+  { title: "Ancient & Modern", subtitle: "Timeless Beauty", desc: "Hoi An's lantern-lit streets to Saigon's electric nightlife.", bg: "bg-gradient-to-br from-orange-600 via-amber-500 to-yellow-400" },
+  { title: "Endless Adventure", subtitle: "Your Journey Begins", desc: "Trek rice fields, cruise the Mekong, lounge on Phu Quoc.", bg: "bg-gradient-to-br from-green-700 via-emerald-600 to-lime-500" },
+];
+
+const DESTINATIONS = [
+  { slug: "ha-long-bay", name: "Ha Long Bay", e: "⛰️", color: "from-emerald-400 to-teal-500" },
+  { slug: "hoi-an", name: "Hoi An", e: "🏮", color: "from-amber-400 to-orange-500" },
+  { slug: "sapa", name: "Sapa", e: "🌾", color: "from-green-400 to-emerald-500" },
+  { slug: "hanoi", name: "Hanoi", e: "🏛️", color: "from-yellow-400 to-amber-500" },
+  { slug: "da-nang", name: "Da Nang", e: "🌊", color: "from-sky-400 to-blue-500" },
+  { slug: "ninh-binh", name: "Ninh Binh", e: "🛶", color: "from-lime-400 to-green-500" },
+  { slug: "hue", name: "Hue", e: "🏯", color: "from-purple-400 to-indigo-500" },
+  { slug: "phu-quoc", name: "Phu Quoc", e: "🏝️", color: "from-cyan-400 to-blue-500" },
+];
+
+export default function HomePage() {
+  return (
+    <>
+      {/* Hero */}
+      <section className={`relative pt-16 h-[580px] md:h-[700px] ${SLIDES[0].bg} overflow-hidden`}>
+        <div className="absolute inset-0 opacity-20" style={{backgroundImage:"radial-gradient(circle at 25% 30%, rgba(255,255,255,0.3) 0%, transparent 50%), radial-gradient(circle at 75% 70%, rgba(255,255,255,0.2) 0%, transparent 50%)"}} />
+        <div className="relative z-10 h-full flex items-center">
+          <div className="max-w-5xl mx-auto px-4">
+            <div className="max-w-2xl">
+              <span className="eyebrow inline-block rounded-full px-4 py-1.5 bg-white/20 text-white/90 backdrop-blur text-xs mb-6">✈️ AI-Powered Vietnam Travel</span>
+              <h1 className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-none mb-3 drop-shadow-lg">{SLIDES[0].title}</h1>
+              <p className="font-heading text-2xl md:text-5xl text-white/90 mb-4 font-light italic drop-shadow">{SLIDES[0].subtitle}</p>
+              <p className="text-lg text-white/70 mb-8 max-w-lg drop-shadow">{SLIDES[0].desc}</p>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <Link href="/destinations"><Button size="lg" className="btn-magnetic rounded-full px-8 py-6 text-sm font-semibold bg-white text-gray-900 hover:bg-white/90 group">Explore Destinations <ArrowRight className="btn-icon h-4 w-4 ml-2" /></Button></Link>
+                <Link href="/plan/chat"><Button size="lg" variant="outline" className="rounded-full px-8 py-6 text-sm font-semibold border-white/30 text-white hover:bg-white/10"><Sparkles className="h-4 w-4 mr-2" /> Ask AI Concierge</Button></Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Intro + Stats */}
+      <section className="py-14 bg-white border-b">
+        <div className="max-w-5xl mx-auto px-4">
+          <div className="grid md:grid-cols-5 gap-8 items-center">
+            <div className="md:col-span-3">
+              <Sparkles className="h-7 w-7 text-emerald mb-3" />
+              <h2 className="font-heading text-2xl md:text-3xl font-bold text-gray-900 mb-3">Vietnam Travel, <span className="text-emerald">Reimagined</span></h2>
+              <p className="text-gray-500 text-sm leading-relaxed">PlanVietnam combines <strong className="text-gray-700">15+ years of local expertise</strong> with <strong className="text-gray-700">cutting-edge AI</strong> to create the most intelligent Vietnam travel platform. Browse 50+ curated tours, get personalized itineraries in seconds, and book with confidence — all in one place. <span className="text-emerald font-medium">No sign-up required. Always free.</span></p>
+            </div>
+            <div className="md:col-span-2 grid grid-cols-2 gap-3">
+              {[{ v: "500+", l: "Happy Travelers", icon: "😊" },{ v: "50+", l: "Curated Tours", icon: "🗺️" },{ v: "15+", l: "Years Exp.", icon: "⭐" },{ v: "4.9", l: "Avg Rating", icon: "💯" }].map(s => (
+                <div key={s.l} className="bg-gray-50 rounded-xl p-4 text-center border"><span className="text-xl mb-1 block">{s.icon}</span><p className="font-heading text-xl font-bold text-gray-900">{s.v}</p><p className="text-[10px] text-gray-400 uppercase tracking-wider mt-0.5">{s.l}</p></div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Group Tours */}
+      <section className="py-16 md:py-20">
+        <div className="max-w-5xl mx-auto px-4">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-10">
+            <div><span className="eyebrow inline-block text-emerald mb-3">Group Tours</span><h2 className="font-heading text-2xl md:text-4xl font-bold text-gray-900">Travel Together, Spend Less</h2><p className="text-gray-500 text-sm mt-2">Fixed schedule adventures. From $299/person.</p></div>
+            <Link href="/tours/group" className="text-sm font-semibold text-emerald flex items-center gap-1 mt-3 md:mt-0">View All <ArrowRight className="h-3.5 w-3.5 btn-icon" /></Link>
+          </div>
+          <ToursClientSection type="group" />
+        </div>
+      </section>
+
+      {/* AI Comparison */}
+      <section className="py-16 md:py-20 bg-gray-50/50">
+        <div className="max-w-5xl mx-auto px-4">
+          <div className="text-center mb-12"><span className="eyebrow inline-block text-emerald mb-3">AI Advantage</span><h2 className="font-heading text-2xl md:text-4xl font-bold text-gray-900 mb-3">Why PlanVietnam AI Is Different</h2><p className="text-gray-500 text-sm max-w-lg mx-auto">Real-time tour data, local expertise, instant booking.</p></div>
+          <div className="grid md:grid-cols-3 gap-5 mb-10">
+            {[{ icon: Bot, title: "Generic AI Chatbots", desc: "Hallucinate prices. No real-time data.", tag: "Limited", color: "red" },{ icon: Globe, title: "Travel Websites", desc: "Static content. No personalization.", tag: "Slow", color: "amber" },{ icon: Sparkles, title: "PlanVietnam AI", desc: "Real-time data. Smart itineraries. 24/7 concierge.", tag: "Smart", color: "emerald" }].map(item => (
+              <div key={item.title} className="bg-white rounded-2xl p-6 border card-hover"><item.icon className={`h-7 w-7 mb-3 ${item.color==='red'?'text-red-400':item.color==='amber'?'text-amber-400':'text-emerald'}`} /><h3 className="font-bold text-gray-900 mb-1 text-sm">{item.title}</h3><Badge variant="outline" className={`bg-${item.color}-50 text-${item.color}-600 border-${item.color}-100 text-[10px] mb-3`}>{item.tag}</Badge><p className="text-xs text-gray-500 leading-relaxed">{item.desc}</p></div>
+            ))}
+          </div>
+          <div className="text-center"><Link href="/plan/chat"><Button size="lg" className="btn-magnetic rounded-full px-8 py-5 bg-emerald text-white hover:bg-emerald/90 group text-sm font-semibold">Try AI Concierge Free <ArrowRight className="btn-icon h-4 w-4 ml-2" /></Button></Link></div>
+        </div>
+      </section>
+
+      {/* Private Tours */}
+      <section className="py-16 md:py-20">
+        <div className="max-w-5xl mx-auto px-4">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-10">
+            <div><span className="eyebrow inline-block text-ocean mb-3">Private Tours</span><h2 className="font-heading text-2xl md:text-4xl font-bold text-gray-900">Your Journey, Your Way</h2><p className="text-gray-500 text-sm mt-2">Fully customizable private tours. From $1,500/group.</p></div>
+            <Link href="/tours/private" className="text-sm font-semibold text-ocean flex items-center gap-1 mt-3 md:mt-0">View All <ArrowRight className="h-3.5 w-3.5 btn-icon" /></Link>
+          </div>
+          <ToursClientSection type="private" />
+        </div>
+      </section>
+
+      {/* Destinations */}
+      <section className="py-16 md:py-20 bg-gray-50">
+        <div className="max-w-5xl mx-auto px-4">
+          <div className="text-center mb-10"><span className="eyebrow inline-block text-amber-500 mb-3">Places to Go</span><h2 className="font-heading text-2xl md:text-4xl font-bold text-gray-900 mb-3">Explore Vietnam</h2></div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {DESTINATIONS.map(d => (
+              <Link key={d.slug} href={`/destinations/${d.slug}`} className={`group relative rounded-2xl overflow-hidden aspect-[4/5] card-hover bg-gradient-to-br ${d.color}`}>
+                <div className="absolute inset-0 flex items-center justify-center"><span className="text-6xl opacity-50 group-hover:opacity-70 group-hover:scale-110 transition-all duration-500">{d.e}</span></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-4"><p className="font-heading font-bold text-white text-lg drop-shadow">{d.name}</p></div>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center mt-8"><Link href="/destinations" className="text-sm font-semibold text-gray-500 hover:text-emerald flex items-center justify-center gap-1">View All <ArrowRight className="h-3.5 w-3.5 btn-icon" /></Link></div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-16 md:py-24 bg-emerald text-white text-center">
+        <div className="max-w-3xl mx-auto px-4"><span className="eyebrow inline-block text-white/60 mb-4">Begin Your Journey</span><h2 className="font-heading text-3xl md:text-5xl font-bold mb-3">Ready to discover Vietnam?</h2><p className="text-white/70 text-base max-w-md mx-auto mb-8">Your AI-powered adventure starts here. Free, no sign-up.</p>
+        <Link href="/plan/chat"><Button size="lg" className="btn-magnetic rounded-full px-8 py-5 text-sm font-semibold bg-white text-emerald hover:bg-white/90 group"><Sparkles className="h-4 w-4 mr-2" /> Plan with AI <ArrowRight className="btn-icon h-4 w-4 ml-1" /></Button></Link></div>
+      </section>
+    </>
+  );
+}
+
+// Client component for tours - isolated to prevent hydration crash
+function ToursClientSection({ type }: { type: string }) {
+  try {
+    // This will be handled client-side
+    return <ToursList type={type} />;
+  } catch {
+    return <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{[1,2,3].map(i => <div key={i} className="rounded-2xl bg-gray-100 animate-pulse h-44" />)}</div>;
+  }
+}
+
+// Separate client component
+function ToursList({ type }: { type: string }) {
+  // This is extracted to its own file to isolate any hydration issue
+  return <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div className="rounded-2xl border p-4 text-center py-8">
+      <p className="text-gray-400 text-sm">Loading tours...</p>
+      <Link href={`/tours/${type}`} className="text-emerald text-xs mt-2 inline-block font-medium">Browse {type} tours →</Link>
+    </div>
+  </div>;
+}

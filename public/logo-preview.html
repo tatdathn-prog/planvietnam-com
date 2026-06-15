@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlanVietnam — Logo Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f8faf9; color: #1a1a2e; min-height: 100vh; padding: 3rem 2rem;
+    }
+    .page-header {
+      max-width: 800px; margin: 0 auto 2.5rem; text-align: center;
+    }
+    .page-header h1 {
+      font-family: 'Playfair Display', serif; font-size: 2.4rem; font-weight: 700;
+      color: #059669; letter-spacing: -0.02em; margin-bottom: 0.4rem;
+    }
+    .page-header p { font-size: 1rem; color: #6b7280; font-weight: 400; }
+    .page-header .badge {
+      display: inline-block; margin-top: 0.75rem; padding: 0.25rem 1rem;
+      border-radius: 100px; background: rgba(5,150,105,0.08); color: #059669;
+      font-size: 0.75rem; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase;
+    }
+    .logo-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 2rem; max-width: 800px; margin: 0 auto;
+    }
+    .logo-card {
+      background: #fff; border-radius: 16px; padding: 2.5rem 1.5rem;
+      min-height: 220px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 0.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.03);
+      border: 1px solid rgba(0,0,0,0.04); position: relative;
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+    }
+    .logo-card:hover {
+      box-shadow: 0 4px 20px rgba(0,0,0,0.07), 0 12px 32px rgba(5,150,105,0.06);
+      transform: translateY(-3px);
+    }
+    .style-label {
+      position: absolute; top: 10px; left: 14px;
+      font-size: 0.6rem; font-weight: 600; letter-spacing: 0.6px;
+      text-transform: uppercase; color: #9ca3af;
+      background: rgba(0,0,0,0.02); padding: 0.15rem 0.6rem;
+      border-radius: 4px; border: 1px solid rgba(0,0,0,0.04);
+    }
+    .logo { display: flex; align-items: center; gap: 14px; }
+    .logo-text { line-height: 1; }
+    .logo-brand {
+      font-weight: 700; color: #1a1a2e; letter-spacing: -0.03em;
+    }
+    .logo-brand .dot-vn {
+      font-weight: 500; color: #059669;
+    }
+    .logo-slogan {
+      font-size: 0.65rem; letter-spacing: 0.04em;
+      color: #6b7280; margin-top: 4px; white-space: nowrap;
+    }
+    .opt-elegant-map .logo-brand,
+    .opt-elegant-lotus-pure .logo-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem; font-weight: 400;
+    }
+    .opt-elegant-map .logo-brand .dot-vn,
+    .opt-elegant-lotus-pure .logo-brand .dot-vn {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem; font-weight: 400; font-style: italic;
+      color: #059669;
+    }
+    .opt-elegant-map .logo-slogan,
+    .opt-elegant-lotus-pure .logo-slogan {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.6rem; font-weight: 400; font-style: italic;
+      color: #8b9d8b; letter-spacing: 0.04em;
+    }
+    .page-footer {
+      max-width: 800px; margin: 3rem auto 0; text-align: center;
+      font-size: 0.75rem; color: #9ca3af;
+      border-top: 1px solid rgba(0,0,0,0.04); padding-top: 1.5rem;
+    }
+    @media (max-width: 660px) {
+      body { padding: 2rem 1rem; }
+      .logo-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+      .page-header h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <h1>PlanVietnam.vn</h1>
+    <p>Logo directions — 2 final contenders</p>
+    <span class="badge">Brand Identity · June 2026</span>
+  </header>
+
+  <div class="logo-grid">
+
+    <!-- A ── Elegant Map (Vietnam S-shape outline + map pin) ── -->
+    <div class="logo-card opt-elegant-map">
+      <span class="style-label">Elegant Map</span>
+      <div class="logo">
+        <svg width="32" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Map pin teardrop shape -->
+          <path d="M12 22C12 22 4 14 4 9C4 5 7 2 12 2C17 2 20 5 20 9C20 14 12 22 12 22Z"
+                stroke="#059669" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+          <!-- Vietnam S-shape inside the pin -->
+          <path d="M12 4C12 4 13.5 5.5 13.5 7C13.5 8 12.5 8.5 12.5 9.5
+                   C12.5 10.5 13.5 11 13.5 12
+                   C13.5 13 12.5 13.5 12.5 14.5
+                   C12.5 15.5 13.5 16 13.5 17
+                   C13.5 18.5 12 20 12 20
+                   C12 20 10.5 18.5 10.5 17
+                   C10.5 16 11.5 15.5 11.5 14.5
+                   C11.5 13.5 10.5 13 10.5 12
+                   C10.5 11 11.5 10.5 11.5 9.5
+                   C11.5 8.5 10.5 8 10.5 7
+                   C10.5 5.5 12 4 12 4Z"
+                stroke="#059669" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Small circle at top of pin -->
+          <circle cx="12" cy="2" r="0.6" fill="#059669"/>
+        </svg>
+        <div class="logo-text">
+          <div class="logo-brand">PlanVietnam<span class="dot-vn">.vn</span></div>
+          <div class="logo-slogan">Plan your Vietnam trip in minutes</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- B ── Elegant Lotus Pure (Icon left · Text right) ── -->
+    <div class="logo-card opt-elegant-lotus-pure">
+      <span class="style-label">Elegant Lotus Pure</span>
+      <div class="logo">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Center petal -->
+          <path d="M12 2C12 2 15.5 8 15.5 12C15.5 15 14 17.5 12 18.5C10 17.5 8.5 15 8.5 12C8.5 8 12 2 12 2Z"
+                fill="#d1fae5" stroke="#059669" stroke-width="0.8"/>
+          <!-- Left petal -->
+          <path d="M6.5 6C6.5 6 9 10.5 9 13C9 15.5 7.5 17 6 17C4.5 17 4 15.5 4 13C4 10.5 6.5 6 6.5 6Z"
+                fill="#ecfdf5" stroke="#059669" stroke-width="0.7"/>
+          <!-- Right petal -->
+          <path d="M17.5 6C17.5 6 20 10.5 20 13C20 15.5 19.5 17 18 17C16.5 17 15 15.5 15 13C15 10.5 17.5 6 17.5 6Z"
+                fill="#ecfdf5" stroke="#059669" stroke-width="0.7"/>
+          <!-- Outer left petal -->
+          <path d="M4 10.5C4 10.5 5.5 14 5.5 15.5C5.5 17 4.5 18 3.5 18C2.5 18 2 16.5 2 15C2 13 4 10.5 4 10.5Z"
+                fill="#d1fae5" stroke="#059669" stroke-width="0.5"/>
+          <!-- Outer right petal -->
+          <path d="M20 10.5C20 10.5 21.5 14 21.5 15.5C21.5 17 20.5 18 19.5 18C18.5 18 18 16.5 18 15C18 13 20 10.5 20 10.5Z"
+                fill="#d1fae5" stroke="#059669" stroke-width="0.5"/>
+        </svg>
+        <div class="logo-text">
+          <div class="logo-brand">PlanVietnam<span class="dot-vn">.vn</span></div>
+          <div class="logo-slogan">Plan your Vietnam trip in minutes</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="page-footer">
+    PlanVietnam.vn — Brand Identity Preview · 2 logo directions
+  </footer>
+</body>
+</html>

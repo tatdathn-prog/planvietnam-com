@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlanVietnam | Luxury Travel Concierge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #FDFBF7; color: #1A2E1C; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .luxury-nav { background: rgba(253, 251, 247, 0.8); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="luxury-nav fixed w-full top-0 z-50 border-b border-[#DEDCDB]/30 px-8 py-6 flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-tighter">PlanVietnam</div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium">
+            <a href="/tours" class="hover:opacity-60 transition">Tours</a>
+            <a href="/destinations" class="hover:opacity-60 transition">Destinations</a>
+            <a href="/plan/chat" class="hover:opacity-60 transition text-[#1A2E1C] font-bold">AI Concierge</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center items-center text-center px-4 pt-20">
+        <span class="text-xs uppercase tracking-[0.3em] mb-4 opacity-60">Vietnam Luxury Experiences</span>
+        <h1 class="text-7xl md:text-9xl mb-8 tracking-tight">The Soul of Vietnam</h1>
+        <p class="text-lg font-light mb-12 max-w-xl opacity-80 leading-relaxed">Curated luxury journeys, powered by intelligence. Discover the path less traveled with our AI travel concierge.</p>
+        <a href="/tours" class="border border-[#1A2E1C] px-10 py-4 uppercase text-xs tracking-widest hover:bg-[#1A2E1C] hover:text-white transition">Explore Collection</a>
+    </header>
+
+    <!-- AI Concierge Section (The "C" Prominent AI) -->
+    <section class="max-w-6xl mx-auto py-24 px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-5xl mb-6 leading-tight">Your Digital Travel Partner</h2>
+                <p class="text-lg opacity-70 mb-8">Stop scrolling through endless generic guides. Our AI Concierge understands your preferences to build itineraries that feel personal, exclusive, and authentically Vietnamese.</p>
+                <a href="/plan/chat" class="inline-block bg-[#1A2E1C] text-white px-8 py-4 uppercase text-xs tracking-widest hover:bg-[#334635] transition">Start AI Planning</a>
+            </div>
+            <div class="bg-white p-8 border border-[#EBEBEB] shadow-sm">
+                <div class="h-64 bg-[#F8F7F4] flex items-center justify-center border border-dashed border-[#DEDCDB] mb-6">
+                    <span class="text-[#666] italic">AI Itinerary Interface Placeholder</span>
+                </div>
+                <div class="space-y-4">
+                    <div class="h-2 w-3/4 bg-[#DEDCDB]"></div>
+                    <div class="h-2 w-1/2 bg-[#DEDCDB]"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Preview (The "A" Minimalist Floating Agent) -->
+    <button class="fixed bottom-8 right-8 bg-[#1A2E1C] text-white p-4 rounded-full shadow-2xl hover:scale-105 transition-all z-50 flex items-center gap-2 pr-6">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
+        <span class="text-xs uppercase font-medium">Ask Concierge</span>
+    </button>
+
+</body>
+</html>
